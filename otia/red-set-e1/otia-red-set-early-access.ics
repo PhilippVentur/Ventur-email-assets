@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Otia//Red set early access//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:otia-red-set-early-access-20261216@otia.uk
+DTSTAMP:20261208T100000Z
+DTSTART:20261216T100000Z
+DTEND:20261216T103000Z
+SUMMARY:Otia red set: early access
+DESCRIPTION:Your early access password arrives by email at 10am. Shop at https://otia.uk
+LOCATION:otia.uk
+URL:https://otia.uk
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Otia red set early access in 15 minutes
+END:VALARM
+END:VEVENT
+END:VCALENDAR
